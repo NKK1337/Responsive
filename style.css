@@ -7,7 +7,7 @@
 }
 
 .space {
-    height: 90px;
+    height: 5.625rem;
 }
 
 .bodyimg {
@@ -15,7 +15,7 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    margin-top: -110px;
+    margin-top: -6.875rem;
 }
 
 body {
@@ -30,15 +30,15 @@ header {
     position: sticky;
     top: 0;
     display: flex;
-    padding-top: 50px;
-    padding-left: 65px;
-    padding-right: 65px;
+    padding-top: 3.125rem;
+    padding-left: 4.0625rem;
+    padding-right: 4.0625rem;
     justify-content: space-between;
 }
 
 .logo {
-    width: 200px;
-    height: 40px;
+    width: 12.5rem;
+    height: 2.5rem;
 }
 
 .PageName {
@@ -47,17 +47,17 @@ header {
 
 nav {
     display: flex;
-    width: 400px;
-    height: 55px;
-    border: 1px solid black;
+    width: 25rem;
+    height: 3.4375rem;
+    border: 0.0625rem solid black;
     background-color: black;
-    border-radius: 30px;
+    border-radius: 1.875rem;
     align-items: center;
 }
 
 a {
     color: white;
-    font-size: 25px;
+    font-size: 1.5625rem;
 }
 
 a:hover {
@@ -66,7 +66,7 @@ a:hover {
 
 ul {
     display: flex;
-    font-size: 25px;
+    font-size: 1.5625rem;
     justify-content: space-evenly;
     width: 100%;
 }
@@ -75,34 +75,34 @@ ul {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 200px;
-    height: 55px;
-    border: 1px solid black;
+    width: 12.5rem;
+    height: 3.4375rem;
+    border: 0.0625rem solid black;
     background-color: black;
-    border-radius: 30px;
+    border-radius: 1.875rem;
 }
 
 .burger {
     display: none;
-    font-size: 30px;
+    font-size: 1.875rem;
     cursor: pointer;
 }
 
 .phrase1 {
-    font-size: 100px;
+    font-size: 6.25rem;
     font-weight: bold;
 }
 
 .container {
     display: flex;
-    height: 600px;
+    height: 37.5rem;
     justify-content: space-between;
 }
 
 .left {
     display: flex;
     align-items: center;
-    padding-left: 65px;
+    padding-left: 4.0625rem;
 
 }
 
@@ -110,20 +110,20 @@ ul {
     display: flex;
     justify-content: space-between;
     flex-direction: column;
-    font-size: 30px;
-    line-height: 45px;
-    padding-right: 150px;
-    margin-top: 200px;
+    font-size: 1.875rem;
+    line-height: 2.8125rem;
+    padding-right: 9.375rem;
+    margin-top: 12.5rem;
 }
 
 .box {
     display: flex;
-    height: 50px;
+    height: 3.125rem;
 }
 
 .arrow {
-    height: 150px;
-    width: 150px;
+    height: 9.375rem;
+    width: 9.375rem;
 }
 
 .a0 {
@@ -132,11 +132,11 @@ ul {
 
 .learnmore {
     display: flex;
-    width: 250px;
-    height: 55px;
-    border: 1px solid black;
-    border-radius: 30px;
-    margin-left: 65px;
+    width: 15.625rem;
+    height: 3.4375rem;
+    border: 0.0625rem solid black;
+    border-radius: 1.875rem;
+    margin-left: 4.0625rem;
     align-items: center;
     justify-content: center;
 
@@ -147,16 +147,16 @@ ul {
 }
 
 .formbox {
-    width: 693px;
-    height: 485px;
+    width: 43.3125rem;
+    height: 30.3125rem;
     display: flex;
     flex-direction: column;
     justify-self: center;
     background-color: #fdfbd8;
-    border-radius: 20px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-    margin-top: 150px;
-    padding: 30px;
+    border-radius: 1.25rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.12);
+    margin-top: 9.375rem;
+    padding: 1.875rem;
 }
 
 .fbchild {
@@ -167,65 +167,65 @@ ul {
 .else {
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 1.5rem;
 }
 
 .Fname,
 .Lname {
-    margin-top: 24px;
+    margin-top: 1.5rem;
 }
 
 .fn,
 .ln {
-    width: 295px;
-    height: 38px;
-    padding-left: 12px;
-    border: 1px solid black;
-    border-radius: 25px;
+    width: 18.4375rem;
+    height: 2.375rem;
+    padding-left: 0.75rem;
+    border: 0.0625rem solid black;
+    border-radius: 1.5625rem;
     background-color: #fcf9cb;
-    margin-top: 9px;
+    margin-top: 0.5625rem;
 }
 
 .ln,
 .LastN {
-    margin-left: 50px;
+    margin-left: 3.125rem;
 }
 
 .le,
 .lmsg {
-    padding-top: 15px;
+    padding-top: 0.9375rem;
 }
 
 .eml {
-    padding-left: 12px;
-    width: 645px;
-    height: 38px;
-    border: 1px solid black;
-    border-radius: 25px;
+    padding-left: 0.75rem;
+    width: 40.3125rem;
+    height: 2.375rem;
+    border: 0.0625rem solid black;
+    border-radius: 1.5625rem;
     background-color: #fcf9cb;
 }
 
 textarea {
-    width: 645px;
-    height: 92px;
-    border: 1px solid black;
-    border-radius: 25px;
+    width: 40.3125rem;
+    height: 5.75rem;
+    border: 0.0625rem solid black;
+    border-radius: 1.5625rem;
     background-color: #fcf9cb;
-    padding: 10px 9px;
+    padding: 0.625rem 0.5625rem;
 }
 
 .Formbtn {
     color: white;
-    font-size: 16px;
-    width: 200px;
-    height: 43px;
-    border: 1px solid black;
+    font-size: 1rem;
+    width: 12.5rem;
+    height: 2.6875rem;
+    border: 0.0625rem solid black;
     background-color: black;
-    border-radius: 30px;
+    border-radius: 1.875rem;
 }
 
 ::placeholder {
-    font-size: 15px;
+    font-size: 0.9375rem;
     color: black;
 }
 
@@ -236,64 +236,64 @@ textarea {
 }
 
 h2 {
-    font-size: 49px;
-    margin-top: 140px;
-    margin-bottom: 25px;
+    font-size: 3.0625rem;
+    margin-top: 8.75rem;
+    margin-bottom: 1.5625rem;
 }
 
 .h5 {
-    font-size: 26px;
-    line-height: 35px;
-    margin-bottom: 55px;
+    font-size: 1.625rem;
+    line-height: 2.1875rem;
+    margin-bottom: 3.4375rem;
 }
 
 .Cardcontainer {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    gap: 35px;
+    gap: 2.1875rem;
     justify-content: center;
 }
 
 .card {
-    width: 870px;
-    height: 750px;
+    width: 54.375rem;
+    height: 46.875rem;
     background-color: #e2eefe;
-    border-radius: 25px;
+    border-radius: 1.5625rem;
     flex-direction: column;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.12);
 }
 
 .forcardp {
     width: fit-content;
-    height: 48px;
-    font-size: 32px;
-    margin-left: 65px;
+    height: 3rem;
+    font-size: 2rem;
+    margin-left: 4.0625rem;
 }
 
 .forcardh3 {
     width: fit-content;
-    height: 47px;
-    font-size: 42px;
-    margin-left: 65px;
-    padding-top: 10px;
+    height: 2.9375rem;
+    font-size: 2.625rem;
+    margin-left: 4.0625rem;
+    padding-top: 0.625rem;
 }
 
 .forcardp2 {
     width: fit-content;
-    height: 42px;
-    font-size: 25px;
-    margin-left: 65px;
-    padding-top: 20px;
-    line-height: 35px;
+    height: 2.625rem;
+    font-size: 1.5625rem;
+    margin-left: 4.0625rem;
+    padding-top: 1.25rem;
+    line-height: 2.1875rem;
 }
 
 .cardimg {
-    width: 747px;
-    height: 316px;
-    border-radius: 25px;
-    margin-left: 65px;
-    margin-top: 125px;
+    width: 46.6875rem;
+    height: 19.75rem;
+    border-radius: 1.5625rem;
+    margin-left: 4.0625rem;
+    margin-top: 7.8125rem;
 }
 
 .forflex {
@@ -305,16 +305,16 @@ h2 {
 
 .phrase4 {
     background-color: #CBE0FE;
-    margin-top: 130px;
-    padding-left: 115px;
-    padding-top: 100px;
-    padding-bottom: 80px;
+    margin-top: 8.125rem;
+    padding-left: 7.1875rem;
+    padding-top: 6.25rem;
+    padding-bottom: 5rem;
 }
 
 .enginerd {
-    font-size: 70px;
+    font-size: 4.375rem;
     font-weight: bold;
-    margin-bottom: 100px;
+    margin-bottom: 6.25rem;
 }
 
 .step {
@@ -322,26 +322,26 @@ h2 {
 }
 
 .stp {
-    font-size: 20px;
-    margin-right: 85px;
+    font-size: 1.25rem;
+    margin-right: 5.3125rem;
 }
 
 h3 {
-    font-size: 47px;
+    font-size: 2.9375rem;
 }
 
 .webegin {
-    font-size: 22px;
-    line-height: 30px;
+    font-size: 1.375rem;
+    line-height: 1.875rem;
 }
 
 hr {
     width: 75vw;
     border: none;
-    height: 0.1px;
+    height: 0.0063rem;
     background-color: black;
-    margin-top: 55px;
-    margin-bottom: 55px;
+    margin-top: 3.4375rem;
+    margin-bottom: 3.4375rem;
 }
 
 .lastbox {
@@ -352,35 +352,35 @@ hr {
     background-color: #F9F6B3;
     min-width: 100vw;
     min-height: 100vh;
-    padding-top: 190px;
-    padding-bottom: 50px;
+    padding-top: 11.875rem;
+    padding-bottom: 3.125rem;
 }
 
 .test {
-    font-size: 30px;
-    margin-bottom: 60px;
+    font-size: 1.875rem;
+    margin-bottom: 3.75rem;
 }
 
 blockquote {
-    font-size: 71px;
+    font-size: 4.4375rem;
     font-weight: bold;
 }
 
 .marcus {
-    font-size: 22px;
-    margin-top: 75px;
+    font-size: 1.375rem;
+    margin-top: 4.6875rem;
 }
 
 .optimizing {
-    font-size: 71px;
+    font-size: 4.4375rem;
     font-weight: bold;
-    margin-top: 240px;
+    margin-top: 15rem;
 }
 
-@media (max-width:1023px) {
+@media (max-width:63.9375rem) {
     .logo {
-        width: 315px;
-        height: 61px;
+        width: 19.6875rem;
+        height: 3.8125rem;
     }
 
     nav {
@@ -389,7 +389,7 @@ blockquote {
 
     .burger {
         display: block;
-        font-size: 50px;
+        font-size: 3.125rem;
     }
 
     .container {
@@ -399,31 +399,31 @@ blockquote {
     }
 
     .left {
-        margin: 0px;
-        padding: 0px;
-        margin-top: 65px;
+        margin: 0rem;
+        padding: 0rem;
+        margin-top: 4.0625rem;
         align-items: center;
     }
 
     .right {
-        margin: 0px;
-        padding: 0px;
-        margin-top: 15px;
+        margin: 0rem;
+        padding: 0rem;
+        margin-top: 0.9375rem;
         align-items: center;
     }
 
     .GetStarted {
-        width: 300px;
-        height: 65px;
+        width: 18.75rem;
+        height: 4.0625rem;
     }
 
     .phrase1 {
-        font-size: 70px;
+        font-size: 4.375rem;
     }
 
     .phrase2 {
-        font-size: 25px;
-        line-height: 27px;
+        font-size: 1.5625rem;
+        line-height: 1.6875rem;
         text-align: center;
     }
 
@@ -433,58 +433,58 @@ blockquote {
 
     .learnmore1 {
         display: flex;
-        width: 280px;
-        height: 75px;
-        border: 1px solid black;
-        border-radius: 35px;
+        width: 17.5rem;
+        height: 4.6875rem;
+        border: 0.0625rem solid black;
+        border-radius: 2.1875rem;
         align-items: center;
         justify-content: center;
-        margin-top: 30px;
+        margin-top: 1.875rem;
     }
 
     .arrow {
-        width: 250px;
-        height: 250px;
+        width: 15.625rem;
+        height: 15.625rem;
     }
 
     .box {
-        margin-top: 50px;
+        margin-top: 3.125rem;
     }
 
     h2 {
-        font-size: 35px;
+        font-size: 2.1875rem;
     }
 
     .h5 {
-        font-size: 19px;
-        line-height: 25px;
+        font-size: 1.1875rem;
+        line-height: 1.5625rem;
     }
 
     .card {
-        width: 570px;
-        height: 600px;
+        width: 35.625rem;
+        height: 37.5rem;
     }
 
     .forcardp {
-        font-size: 22px;
+        font-size: 1.375rem;
     }
 
     .forcardh3 {
-        font-size: 22px;
+        font-size: 1.375rem;
     }
 
     .forcardp2 {
-        font-size: 20px;
-        line-height: 30px;
+        font-size: 1.25rem;
+        line-height: 1.875rem;
     }
 
     .cardimg {
-        width: 450px;
-        height: 250px;
+        width: 28.125rem;
+        height: 15.625rem;
     }
 
     .enginerd {
-        font-size: 40px;
+        font-size: 2.5rem;
     }
 
     .step {
@@ -495,144 +495,144 @@ blockquote {
 
     hr {
         width: 65vw;
-        margin-top: 55px;
-        margin-bottom: 55px;
+        margin-top: 3.4375rem;
+        margin-bottom: 3.4375rem;
     }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 48rem) {
     .logo {
-        width: 215px;
-        height: 40px;
+        width: 13.4375rem;
+        height: 2.5rem;
     }
 
     .burger {
-        font-size: 35px;
+        font-size: 2.1875rem;
     }
 
     .GetStarted {
-        width: 230px;
-        height: 60px;
+        width: 14.375rem;
+        height: 3.75rem;
     }
 
     .phrase1 {
-        font-size: 50px;
+        font-size: 3.125rem;
     }
 
     .phrase2 {
-        font-size: 20px;
-        line-height: 28px;
+        font-size: 1.25rem;
+        line-height: 1.75rem;
     }
 
     .formbox {
-        width: 450px;
+        width: 28.125rem;
     }
 
     .fn,
     .ln {
-        width: 180px;
+        width: 11.25rem;
     }
 
     .eml {
-        width: 410px;
+        width: 25.625rem;
     }
 
     textarea {
-        width: 410px;
+        width: 25.625rem;
     }
 
     h2 {
-        font-size: 28px;
+        font-size: 1.75rem;
     }
 
     .h5 {
-        font-size: 15px;
-        line-height: 20px;
+        font-size: 0.9375rem;
+        line-height: 1.25rem;
         text-align: center;
     }
 
     .card {
-        width: 500px;
-        height: 600px;
+        width: 31.25rem;
+        height: 37.5rem;
     }
 
     .forcardp,
     .forcardh3,
     .forcardp2,
     .cardimg {
-        margin-left: 45px;
+        margin-left: 2.8125rem;
     }
 
     .forcardp {
-        font-size: 22px;
+        font-size: 1.375rem;
     }
 
     .forcardh3 {
-        font-size: 22px;
+        font-size: 1.375rem;
     }
 
     .forcardp2 {
-        font-size: 18px;
-        line-height: 30px;
+        font-size: 1.125rem;
+        line-height: 1.875rem;
     }
 
     .cardimg {
-        width: 400px;
-        height: 240px;
+        width: 25rem;
+        height: 15rem;
     }
 
 
     blockquote {
-        font-size: 45px;
+        font-size: 2.8125rem;
     }
 
     .marcus {
-        font-size: 15px;
+        font-size: 0.9375rem;
     }
 
     .optimizing {
-        font-size: 45px;
+        font-size: 2.8125rem;
     }
 }
 
-@media (max-width: 507px) {
+@media (max-width: 31.6875rem) {
     header {
-        padding-left: 20px;
-        padding-right: 20px;
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
     }
 
     .logo {
-        width: 148px;
-        height: 29px;
+        width: 9.25rem;
+        height: 1.8125rem;
     }
 
     .burger {
-        font-size: 30px;
+        font-size: 1.875rem;
     }
 
     .GetStarted {
-        width: 168px;
-        height: 47px;
+        width: 10.5rem;
+        height: 2.9375rem;
     }
 
     .phrase1 {
-        font-size: 40px;
+        font-size: 2.5rem;
     }
 
     .phrase2 {
-        font-size: 20px;
-        line-height: 28px;
+        font-size: 1.25rem;
+        line-height: 1.75rem;
     }
 
     .learnmore1 {
-        width: 200px;
-        height: 60px;
-        border-radius: 35px;
+        width: 12.5rem;
+        height: 3.75rem;
+        border-radius: 2.1875rem;
     }
 
     .arrow {
-        width: 200px;
-        height: 200px;
+        width: 12.5rem;
+        height: 12.5rem;
     }
 
     .fbchild {
@@ -641,58 +641,58 @@ blockquote {
 
     .ln,
     .LastN {
-        margin: 0px;
+        margin: 0rem;
     }
 
     .formbox {
-        width: 350px;
-        height: 540px;
+        width: 21.875rem;
+        height: 33.75rem;
     }
 
     .eml {
-        width: 270px;
+        width: 16.875rem;
     }
 
     textarea {
-        width: 270px;
+        width: 16.875rem;
     }
 
     .card {
-        width: 350px;
-        height: 500px;
+        width: 21.875rem;
+        height: 31.25rem;
     }
 
     .forcardp,
     .forcardh3,
     .forcardp2,
     .cardimg {
-        margin-left: 45px;
+        margin-left: 2.8125rem;
     }
 
     .forcardp {
-        font-size: 15px;
+        font-size: 0.9375rem;
     }
 
     .forcardh3 {
-        font-size: 15px;
+        font-size: 0.9375rem;
     }
 
     .forcardp2 {
-        font-size: 14px;
-        line-height: 30px;
+        font-size: 0.875rem;
+        line-height: 1.875rem;
     }
 
     .cardimg {
-        width: 275px;
-        height: 140px;
+        width: 17.1875rem;
+        height: 8.75rem;
     }
 
     .phrase4 {
-        padding-left: 70px;
+        padding-left: 4.375rem;
     }
 
     .enginerd {
-        font-size: 30px;
+        font-size: 1.875rem;
     }
 
     .step {
@@ -700,12 +700,12 @@ blockquote {
     }
 
     h3 {
-        font-size: 30px;
+        font-size: 1.875rem;
     }
 
     .webegin {
-        font-size: 15px;
-        line-height: 20px;
+        font-size: 0.9375rem;
+        line-height: 1.25rem;
     }
 
     hr {
@@ -713,76 +713,76 @@ blockquote {
     }
 
     blockquote {
-        font-size: 35px;
+        font-size: 2.1875rem;
     }
 
     .marcus {
-        font-size: 15px;
+        font-size: 0.9375rem;
     }
 
     .optimizing {
-        font-size: 35px;
+        font-size: 2.1875rem;
     }
 }
 
-@media (max-width: 403px) {
+@media (max-width: 25.1875rem) {
     header {
-        padding-left: 10px;
-        padding-right: 10px;
+        padding-left: 0.625rem;
+        padding-right: 0.625rem;
     }
 
     .logo {
-        width: 100px;
-        height: 20px;
+        width: 6.25rem;
+        height: 1.25rem;
     }
 
     .burger {
-        font-size: 25px;
+        font-size: 1.5625rem;
     }
 
     .GetStarted {
-        width: 100px;
-        height: 31px;
+        width: 6.25rem;
+        height: 1.9375rem;
     }
 
     .GetStarted a {
-        font-size: 12px;
+        font-size: 0.75rem;
     }
 
     .phrase1 {
-        font-size: 30px;
+        font-size: 1.875rem;
     }
 
     .phrase2 {
-        font-size: 18px;
-        line-height: 25px;
+        font-size: 1.125rem;
+        line-height: 1.5625rem;
     }
 
     .learnmore1 {
-        width: 170px;
-        height: 40px;
-        border-radius: 35px;
+        width: 10.625rem;
+        height: 2.5rem;
+        border-radius: 2.1875rem;
     }
 
     .learnmore1 a {
-        font-size: 18px;
+        font-size: 1.125rem;
     }
 
     .arrow {
-        width: 150px;
-        height: 150px;
+        width: 9.375rem;
+        height: 9.375rem;
     }
 
     .formbox {
-        width: 250px;
-        height: 570px;
+        width: 15.625rem;
+        height: 35.625rem;
     }
 
     .eml {
-        width: 185px;
+        width: 11.5625rem;
     }
 
     textarea {
-        width: 185px;
+        width: 11.5625rem;
     }
 }
