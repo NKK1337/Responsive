@@ -1,0 +1,788 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.space {
+    height: 90px;
+}
+
+.bodyimg {
+    background-image: url("./img/bro.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: -110px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+header {
+    background: transparent;
+    position: sticky;
+    top: 0;
+    display: flex;
+    padding-top: 50px;
+    padding-left: 65px;
+    padding-right: 65px;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 200px;
+    height: 40px;
+}
+
+.PageName {
+    align-content: center;
+}
+
+nav {
+    display: flex;
+    width: 400px;
+    height: 55px;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 30px;
+    align-items: center;
+}
+
+a {
+    color: white;
+    font-size: 25px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    display: flex;
+    font-size: 25px;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.GetStarted {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 55px;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 30px;
+}
+
+.burger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.phrase1 {
+    font-size: 100px;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;
+    height: 600px;
+    justify-content: space-between;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    padding-left: 65px;
+
+}
+
+.right {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    font-size: 30px;
+    line-height: 45px;
+    padding-right: 150px;
+    margin-top: 200px;
+}
+
+.box {
+    display: flex;
+    height: 50px;
+}
+
+.arrow {
+    height: 150px;
+    width: 150px;
+}
+
+.a0 {
+    color: black;
+}
+
+.learnmore {
+    display: flex;
+    width: 250px;
+    height: 55px;
+    border: 1px solid black;
+    border-radius: 30px;
+    margin-left: 65px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.learnmore1 {
+    display: none;
+}
+
+.formbox {
+    width: 693px;
+    height: 485px;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    background-color: #fdfbd8;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    margin-top: 150px;
+    padding: 30px;
+}
+
+.fbchild {
+    display: flex;
+    flex-direction: row;
+}
+
+.else {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.Fname,
+.Lname {
+    margin-top: 24px;
+}
+
+.fn,
+.ln {
+    width: 295px;
+    height: 38px;
+    padding-left: 12px;
+    border: 1px solid black;
+    border-radius: 25px;
+    background-color: #fcf9cb;
+    margin-top: 9px;
+}
+
+.ln,
+.LastN {
+    margin-left: 50px;
+}
+
+.le,
+.lmsg {
+    padding-top: 15px;
+}
+
+.eml {
+    padding-left: 12px;
+    width: 645px;
+    height: 38px;
+    border: 1px solid black;
+    border-radius: 25px;
+    background-color: #fcf9cb;
+}
+
+textarea {
+    width: 645px;
+    height: 92px;
+    border: 1px solid black;
+    border-radius: 25px;
+    background-color: #fcf9cb;
+    padding: 10px 9px;
+}
+
+.Formbtn {
+    color: white;
+    font-size: 16px;
+    width: 200px;
+    height: 43px;
+    border: 1px solid black;
+    background-color: black;
+    border-radius: 30px;
+}
+
+::placeholder {
+    font-size: 15px;
+    color: black;
+}
+
+.Mphrase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    font-size: 49px;
+    margin-top: 140px;
+    margin-bottom: 25px;
+}
+
+.h5 {
+    font-size: 26px;
+    line-height: 35px;
+    margin-bottom: 55px;
+}
+
+.Cardcontainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 35px;
+    justify-content: center;
+}
+
+.card {
+    width: 870px;
+    height: 750px;
+    background-color: #e2eefe;
+    border-radius: 25px;
+    flex-direction: column;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.forcardp {
+    width: fit-content;
+    height: 48px;
+    font-size: 32px;
+    margin-left: 65px;
+}
+
+.forcardh3 {
+    width: fit-content;
+    height: 47px;
+    font-size: 42px;
+    margin-left: 65px;
+    padding-top: 10px;
+}
+
+.forcardp2 {
+    width: fit-content;
+    height: 42px;
+    font-size: 25px;
+    margin-left: 65px;
+    padding-top: 20px;
+    line-height: 35px;
+}
+
+.cardimg {
+    width: 747px;
+    height: 316px;
+    border-radius: 25px;
+    margin-left: 65px;
+    margin-top: 125px;
+}
+
+.forflex {
+    height: inherit;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+}
+
+.phrase4 {
+    background-color: #CBE0FE;
+    margin-top: 130px;
+    padding-left: 115px;
+    padding-top: 100px;
+    padding-bottom: 80px;
+}
+
+.enginerd {
+    font-size: 70px;
+    font-weight: bold;
+    margin-bottom: 100px;
+}
+
+.step {
+    display: flex;
+}
+
+.stp {
+    font-size: 20px;
+    margin-right: 85px;
+}
+
+h3 {
+    font-size: 47px;
+}
+
+.webegin {
+    font-size: 22px;
+    line-height: 30px;
+}
+
+hr {
+    width: 75vw;
+    border: none;
+    height: 0.1px;
+    background-color: black;
+    margin-top: 55px;
+    margin-bottom: 55px;
+}
+
+.lastbox {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    text-align: center;
+    background-color: #F9F6B3;
+    min-width: 100vw;
+    min-height: 100vh;
+    padding-top: 190px;
+    padding-bottom: 50px;
+}
+
+.test {
+    font-size: 30px;
+    margin-bottom: 60px;
+}
+
+blockquote {
+    font-size: 71px;
+    font-weight: bold;
+}
+
+.marcus {
+    font-size: 22px;
+    margin-top: 75px;
+}
+
+.optimizing {
+    font-size: 71px;
+    font-weight: bold;
+    margin-top: 240px;
+}
+
+@media (max-width:1023px) {
+    .logo {
+        width: 315px;
+        height: 61px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+        font-size: 50px;
+    }
+
+    .container {
+        flex-direction: column;
+        justify-content: start;
+        align-items: center;
+    }
+
+    .left {
+        margin: 0px;
+        padding: 0px;
+        margin-top: 65px;
+        align-items: center;
+    }
+
+    .right {
+        margin: 0px;
+        padding: 0px;
+        margin-top: 15px;
+        align-items: center;
+    }
+
+    .GetStarted {
+        width: 300px;
+        height: 65px;
+    }
+
+    .phrase1 {
+        font-size: 70px;
+    }
+
+    .phrase2 {
+        font-size: 25px;
+        line-height: 27px;
+        text-align: center;
+    }
+
+    .learnmore {
+        display: none;
+    }
+
+    .learnmore1 {
+        display: flex;
+        width: 280px;
+        height: 75px;
+        border: 1px solid black;
+        border-radius: 35px;
+        align-items: center;
+        justify-content: center;
+        margin-top: 30px;
+    }
+
+    .arrow {
+        width: 250px;
+        height: 250px;
+    }
+
+    .box {
+        margin-top: 50px;
+    }
+
+    h2 {
+        font-size: 35px;
+    }
+
+    .h5 {
+        font-size: 19px;
+        line-height: 25px;
+    }
+
+    .card {
+        width: 570px;
+        height: 600px;
+    }
+
+    .forcardp {
+        font-size: 22px;
+    }
+
+    .forcardh3 {
+        font-size: 22px;
+    }
+
+    .forcardp2 {
+        font-size: 20px;
+        line-height: 30px;
+    }
+
+    .cardimg {
+        width: 450px;
+        height: 250px;
+    }
+
+    .enginerd {
+        font-size: 40px;
+    }
+
+    .step {
+        display: flex;
+        flex-direction: column;
+    }
+
+
+    hr {
+        width: 65vw;
+        margin-top: 55px;
+        margin-bottom: 55px;
+    }
+}
+
+@media (max-width: 768px) {
+    .logo {
+        width: 215px;
+        height: 40px;
+    }
+
+    .burger {
+        font-size: 35px;
+    }
+
+    .GetStarted {
+        width: 230px;
+        height: 60px;
+    }
+
+    .phrase1 {
+        font-size: 50px;
+    }
+
+    .phrase2 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .formbox {
+        width: 450px;
+    }
+
+    .fn,
+    .ln {
+        width: 180px;
+    }
+
+    .eml {
+        width: 410px;
+    }
+
+    textarea {
+        width: 410px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .h5 {
+        font-size: 15px;
+        line-height: 20px;
+        text-align: center;
+    }
+
+    .card {
+        width: 500px;
+        height: 600px;
+    }
+
+    .forcardp,
+    .forcardh3,
+    .forcardp2,
+    .cardimg {
+        margin-left: 45px;
+    }
+
+    .forcardp {
+        font-size: 22px;
+    }
+
+    .forcardh3 {
+        font-size: 22px;
+    }
+
+    .forcardp2 {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .cardimg {
+        width: 400px;
+        height: 240px;
+    }
+
+
+    blockquote {
+        font-size: 45px;
+    }
+
+    .marcus {
+        font-size: 15px;
+    }
+
+    .optimizing {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 507px) {
+    header {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .logo {
+        width: 148px;
+        height: 29px;
+    }
+
+    .burger {
+        font-size: 30px;
+    }
+
+    .GetStarted {
+        width: 168px;
+        height: 47px;
+    }
+
+    .phrase1 {
+        font-size: 40px;
+    }
+
+    .phrase2 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .learnmore1 {
+        width: 200px;
+        height: 60px;
+        border-radius: 35px;
+    }
+
+    .arrow {
+        width: 200px;
+        height: 200px;
+    }
+
+    .fbchild {
+        flex-direction: column;
+    }
+
+    .ln,
+    .LastN {
+        margin: 0px;
+    }
+
+    .formbox {
+        width: 350px;
+        height: 540px;
+    }
+
+    .eml {
+        width: 270px;
+    }
+
+    textarea {
+        width: 270px;
+    }
+
+    .card {
+        width: 350px;
+        height: 500px;
+    }
+
+    .forcardp,
+    .forcardh3,
+    .forcardp2,
+    .cardimg {
+        margin-left: 45px;
+    }
+
+    .forcardp {
+        font-size: 15px;
+    }
+
+    .forcardh3 {
+        font-size: 15px;
+    }
+
+    .forcardp2 {
+        font-size: 14px;
+        line-height: 30px;
+    }
+
+    .cardimg {
+        width: 275px;
+        height: 140px;
+    }
+
+    .phrase4 {
+        padding-left: 70px;
+    }
+
+    .enginerd {
+        font-size: 30px;
+    }
+
+    .step {
+        display: flex;
+    }
+
+    h3 {
+        font-size: 30px;
+    }
+
+    .webegin {
+        font-size: 15px;
+        line-height: 20px;
+    }
+
+    hr {
+        width: 75vw;
+    }
+
+    blockquote {
+        font-size: 35px;
+    }
+
+    .marcus {
+        font-size: 15px;
+    }
+
+    .optimizing {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 403px) {
+    header {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .logo {
+        width: 100px;
+        height: 20px;
+    }
+
+    .burger {
+        font-size: 25px;
+    }
+
+    .GetStarted {
+        width: 100px;
+        height: 31px;
+    }
+
+    .GetStarted a {
+        font-size: 12px;
+    }
+
+    .phrase1 {
+        font-size: 30px;
+    }
+
+    .phrase2 {
+        font-size: 18px;
+        line-height: 25px;
+    }
+
+    .learnmore1 {
+        width: 170px;
+        height: 40px;
+        border-radius: 35px;
+    }
+
+    .learnmore1 a {
+        font-size: 18px;
+    }
+
+    .arrow {
+        width: 150px;
+        height: 150px;
+    }
+
+    .formbox {
+        width: 250px;
+        height: 570px;
+    }
+
+    .eml {
+        width: 185px;
+    }
+
+    textarea {
+        width: 185px;
+    }
+}
